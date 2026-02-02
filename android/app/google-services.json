@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "513376226661",
+    "project_id": "testini-coz",
+    "storage_bucket": "testini-coz.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:513376226661:android:19a8f1036f32700514258c",
+        "android_client_info": {
+          "package_name": "com.example.testini_coz"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBEQgjLZs9gtcNUwD_kZc9KyVsqG_tBU84"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
